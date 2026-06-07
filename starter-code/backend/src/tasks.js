@@ -26,6 +26,9 @@ export function getTasks(req, res) {
 }
 
 export function createTask(req, res) {
+  console.log(`[DEBUG] POST /api/tasks body:`, req.body);
+  console.log(`[DEBUG] POST /api/tasks headers:`, req.headers);
+
   const title = req.body.title?.trim();
 
   if (!title) {
